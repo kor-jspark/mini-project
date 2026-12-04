@@ -1,0 +1,13 @@
+train: C:/Users/USER/Desktop/dataset/Ai MP/train/images
+val: C:/Users\USER/Desktop/dataset/Ai MP/valid/images
+test: C:/Users/USER/Desktop/dataset/Ai MP/test/images
+
+nc: 3
+names: ['sucker_node', 'sucker_node_no_leaf', 'sucker_shoot']
+
+roboflow:
+  workspace: -mftqf
+  project: sucker-instance-l6v67
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/-mftqf/sucker-instance-l6v67/dataset/dataset
